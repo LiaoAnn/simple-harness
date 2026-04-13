@@ -1,0 +1,11 @@
+services:
+  app:
+    image: mcr.microsoft.com/devcontainers/typescript-node:24-trixie
+    command: sleep infinity
+    user: node
+    volumes:
+      - ../..:/workspaces:cached
+      - pnpm_store:/home/node/.pnpm-store
+
+volumes:
+  pnpm_store:
